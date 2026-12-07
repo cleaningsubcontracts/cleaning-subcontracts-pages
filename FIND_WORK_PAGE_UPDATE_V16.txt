@@ -1,0 +1,25 @@
+CLEANING SUBCONTRACTS – FIND WORK PAGE UPDATE V16
+
+The Find Work page has been redesigned as the primary registration/conversion page.
+
+Changes:
+- Stronger headline and prominent Register for Work CTA.
+- Clear explanation that this is a subcontractor expression-of-interest network, not an employee vacancy board.
+- Benefits section focused on matching services, locations and availability.
+- Six cleaning service categories.
+- Three-step registration process.
+- Target audience explanation: established cleaning businesses, sole traders, small teams and specialist providers.
+- Pre-registration information checklist.
+- Repeated registration calls to action.
+- Clear statement that registration does not guarantee work, contracts, hours or income.
+- Updated page title, meta description and social sharing descriptions.
+- Responsive styling for desktop and mobile.
+
+QA:
+- One H1.
+- Six main content sections.
+- All internal links checked and resolved.
+- Registration links point to /register.html.
+- Existing navigation and page URL retained.
+
+The package is prepared locally and has not been deployed to GitHub or Cloudflare Pages.
