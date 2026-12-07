@@ -296,3 +296,10 @@ input,select,textarea{border-color:#c9dfe2;color:#173b46}input:focus,select:focu
 .header .nav>.navlinks{background:#fff}
 .header .nav>.navlinks a{color:#365963}
 .notice{border-left-color:#e5ad37;background:#fff8e8;color:#68532c}
+
+/* Final website release: legal identity and form notice readability */
+.footer-abn{display:inline-block;margin-left:8px;color:#d5e2df;font-size:.88em}
+.form-privacy-note{font-size:.9rem;line-height:1.55;color:#52636a;margin:14px 0}
+.form-consent{margin-top:18px;padding:14px;border:1px solid #d8e2e4;border-radius:10px;background:#f7faf9}
+.form-consent label{display:flex;gap:10px;align-items:flex-start}
+.form-consent input{margin-top:4px;flex:0 0 auto}

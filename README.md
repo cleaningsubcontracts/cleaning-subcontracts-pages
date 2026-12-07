@@ -13,3 +13,6 @@ Do not run `wrangler deploy`. This repository is for Cloudflare Pages static hos
 
 The website files (including `index.html` and `assets/`) are at the repository root.
 Cloudflare Pages clean URLs should serve HTML pages without the `.html` extension.
+
+
+See `LEGAL_COMPLIANCE_HANDOVER.md` for owner launch gates and compliance documents still required.
