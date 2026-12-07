@@ -77,7 +77,19 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!result.ok || !data.success) throw new Error(data.message || 'Your submission could not be sent. Please try again.');
         responseBox.classList.add('success');
         responseBox.textContent = 'Thank you. Your information has been submitted successfully. Our team will review your enquiry and contact you if further information is required.';
-        form.querySelectorAll(':scope > :not(.form-response)').forEach(el => { el.hidden = true; });
+
+        // Replace the form with a clear completed state. Do not leave the
+        // submit control showing "Sending…" after Web3Forms confirms success.
+        form.querySelectorAll('.formstep, .formnav, .progress, [data-step-label], .form-privacy-note, .form-consent').forEach(el => {
+          el.hidden = true;
+        });
+        if (submitButton) {
+          submitButton.textContent = 'Submitted ✓';
+          submitButton.disabled = true;
+          submitButton.setAttribute('aria-label', 'Registration submitted successfully');
+        }
+        form.setAttribute('data-submission-status', 'submitted');
+        responseBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
       } catch (error) {
         responseBox.classList.add('error');
         responseBox.textContent = error.message || 'Something went wrong. Please try again or contact us directly.';
