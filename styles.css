@@ -518,3 +518,33 @@ a{transition:color .18s ease,background-color .18s ease,border-color .18s ease}
  .site-register-cta .btn,.cta .btn{width:100%}
  .nav .btn,header .btn{white-space:normal}
 }
+
+
+/* V18 – header alignment and clearer brand proposition */
+@media (min-width:1280px) {
+  .header .nav {
+    grid-template-columns:max-content minmax(0,1fr) max-content !important;
+    grid-template-areas:"brand links action" !important;
+    column-gap:clamp(10px,1.1vw,18px) !important;
+  }
+  .header .nav > .navlinks {
+    justify-content:flex-end !important;
+    gap:clamp(2px,.35vw,7px) !important;
+  }
+  .header .nav > .btn {
+    justify-self:start !important;
+    margin-left:0 !important;
+  }
+  .header .nav > .brand small {
+    font-size:7px !important;
+    letter-spacing:.85px !important;
+    color:#008f91 !important;
+    font-weight:850 !important;
+  }
+}
+@media (min-width:1280px) and (max-width:1500px) {
+  .header .nav > .brand {font-size:18px !important;gap:8px !important}
+  .header .nav > .brand small {font-size:6px !important;letter-spacing:.55px !important}
+  .header .nav > .navlinks a {font-size:11px !important;padding-left:5px !important;padding-right:5px !important}
+  .header .nav > .btn {font-size:12px !important;padding:10px 12px !important}
+}

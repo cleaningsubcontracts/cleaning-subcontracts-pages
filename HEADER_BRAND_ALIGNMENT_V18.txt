@@ -1,0 +1,21 @@
+CLEANING SUBCONTRACTS – HEADER & BRAND POSITIONING UPDATE V18
+
+Header layout:
+- Business name and logo remain anchored on the far left.
+- Desktop navigation tabs are aligned to the right.
+- “Register for Work →” sits immediately to the right of the navigation tabs, rather than being separated by a large empty gap.
+- Tablet/mobile menu behaviour is retained.
+
+Brand one-liner:
+Replaced “SUBCONTRACTOR NETWORK” and the outdated phrase “Independent commercial cleaning contractor network” with:
+“Connecting cleaning businesses with commercial work”
+
+The wording communicates the purpose of the business without promising that work is currently available or guaranteed.
+
+QA:
+- Updated all 858 HTML pages.
+- No pages retain the outdated positioning phrase.
+- All header brand taglines match.
+- Stylesheet cache references updated to V24.
+
+The package is prepared locally and has not been deployed to GitHub or Cloudflare Pages.
