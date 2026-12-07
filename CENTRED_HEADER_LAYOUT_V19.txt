@@ -1,0 +1,12 @@
+CLEANING SUBCONTRACTS – CENTRED HEADER LAYOUT V19
+
+Layout update:
+- Brand/logo and tagline centred at the top of the header.
+- Navigation tabs grouped together in a centred row beneath the brand.
+- Register for Work button grouped with the header content, centred beneath the tabs on medium/mobile layouts and positioned at the far right of the centred header block on wide desktop layouts.
+- Responsive breakpoints retain a usable mobile menu.
+- No navigation labels or page URLs changed.
+- Updated stylesheet cache references to V25.
+
+Applied to all 858 HTML pages.
+Prepared locally; not yet deployed to GitHub or Cloudflare Pages.

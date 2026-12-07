@@ -548,3 +548,152 @@ a{transition:color .18s ease,background-color .18s ease,border-color .18s ease}
   .header .nav > .navlinks a {font-size:11px !important;padding-left:5px !important;padding-right:5px !important}
   .header .nav > .btn {font-size:12px !important;padding:10px 12px !important}
 }
+
+
+/* V19 – centred brand and navigation header */
+@media (min-width: 1280px) {
+  .header .nav {
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:center !important;
+    justify-content:center !important;
+    gap:8px !important;
+    min-height:112px !important;
+    padding:12px 0 10px !important;
+  }
+  .header .nav > .brand {
+    display:flex !important;
+    justify-content:center !important;
+    align-items:center !important;
+    width:auto !important;
+    min-width:0 !important;
+    max-width:100% !important;
+    text-align:left !important;
+    margin:0 auto !important;
+  }
+  .header .nav > .navlinks {
+    display:flex !important;
+    position:static !important;
+    width:auto !important;
+    max-width:100% !important;
+    justify-content:center !important;
+    align-items:center !important;
+    flex-wrap:wrap !important;
+    gap:4px !important;
+    margin:0 auto !important;
+  }
+  .header .nav > .navlinks a {
+    padding:8px 10px !important;
+    font-size:12px !important;
+  }
+  .header .nav > .btn {
+    position:absolute !important;
+    right:0 !important;
+    bottom:10px !important;
+    min-height:38px !important;
+    padding:9px 13px !important;
+    font-size:12px !important;
+  }
+  .header .nav > .menu-toggle { display:none !important; }
+}
+/* At medium widths, centre the logo above a centred navigation row. */
+@media (min-width: 621px) and (max-width: 1279px) {
+  .header .nav {
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:center !important;
+    justify-content:center !important;
+    gap:8px !important;
+    min-height:0 !important;
+    padding:12px 0 !important;
+  }
+  .header .nav > .brand {
+    justify-content:center !important;
+    margin:0 auto !important;
+    width:auto !important;
+    max-width:100% !important;
+  }
+  .header .nav > .navlinks {
+    display:flex !important;
+    position:static !important;
+    flex-direction:row !important;
+    flex-wrap:wrap !important;
+    justify-content:center !important;
+    align-items:center !important;
+    width:100% !important;
+    max-height:none !important;
+    overflow:visible !important;
+    padding:0 !important;
+    border:0 !important;
+    background:transparent !important;
+    box-shadow:none !important;
+    gap:4px !important;
+  }
+  .header .nav > .navlinks a {
+    width:auto !important;
+    padding:8px 9px !important;
+    font-size:12px !important;
+  }
+  .header .nav > .btn {
+    position:static !important;
+    display:inline-flex !important;
+    margin:0 auto !important;
+    min-height:38px !important;
+    padding:9px 14px !important;
+  }
+  .header .nav > .menu-toggle { display:none !important; }
+}
+/* Mobile: compact centred logo with menu and a clear registration action. */
+@media (max-width: 620px) {
+  .header .nav {
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:center !important;
+    justify-content:center !important;
+    gap:9px !important;
+    min-height:0 !important;
+    padding:12px 0 !important;
+  }
+  .header .nav > .brand {
+    justify-content:center !important;
+    text-align:left !important;
+    margin:0 auto !important;
+    width:auto !important;
+    max-width:100% !important;
+    font-size:16px !important;
+  }
+  .header .nav > .menu-toggle {
+    display:block !important;
+    position:absolute !important;
+    top:12px !important;
+    right:0 !important;
+    width:40px !important;
+    height:40px !important;
+  }
+  .header .nav > .btn {
+    display:inline-flex !important;
+    position:static !important;
+    margin:0 auto !important;
+    min-height:38px !important;
+    padding:9px 14px !important;
+    font-size:12px !important;
+  }
+  .header .nav > .navlinks {
+    display:none !important;
+    position:absolute !important;
+    top:100% !important;
+    left:0 !important;
+    right:0 !important;
+    width:100% !important;
+    flex-direction:column !important;
+    align-items:stretch !important;
+    padding:12px !important;
+    background:#fff !important;
+    border:1px solid var(--line) !important;
+    border-radius:0 0 14px 14px !important;
+    box-shadow:0 16px 30px rgba(20,48,63,.14) !important;
+    z-index:120 !important;
+  }
+  .header .nav > .navlinks.open { display:flex !important; }
+  .header .nav > .navlinks a { width:100% !important; justify-content:center !important; }
+}
