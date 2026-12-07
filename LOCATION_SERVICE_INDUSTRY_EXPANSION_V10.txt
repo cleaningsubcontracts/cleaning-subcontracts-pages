@@ -1,0 +1,34 @@
+CLEANING SUBCONTRACTS – LOCATION × SERVICE × INDUSTRY EXPANSION V10
+
+Coverage:
+- 13 existing target locations
+- 15 service categories per location
+- 11 industry/workplace categories per location
+- 338 new location/category landing pages (13 × (15 + 11))
+- 13 parent location pages updated with links to all 15 services and all 11 industries
+- Sitemap now contains 482 URLs
+
+Service categories:
+Office & commercial; strata & apartment; medical & healthcare; retail & shopping centre; hospitality & food venue; industrial & warehouse; education & childcare; builders & post-construction; deep & periodic; carpet & upholstery; window & glass; floor care & machine scrubbing; pressure & exterior; washroom hygiene & consumables; event & one-off cleaning.
+
+Industry categories:
+Corporate offices & business parks; strata, apartments & property management; healthcare & allied health; retail, shopping centres & showrooms; hospitality, cafes & accommodation; schools, colleges & childcare; warehousing, logistics & manufacturing; construction & commercial property; gyms, fitness & recreation; community, civic & public facilities; events & function venues.
+
+Resource page fix:
+- Resources index now links directly to stable root-level guide pages rather than relying on nested /resources/ paths.
+- Root-level guide copies are present in the package.
+- Canonical URLs for the five guide pages now point to their root-level URLs.
+- Sitemap lists root-level guide URLs, avoiding duplicate nested copies.
+
+QA:
+- 509 HTML files in the package.
+- All internal root-relative links resolve to files in the package.
+- All pages have a title, meta description and canonical URL.
+- New pages include Open Graph and Twitter share metadata and WebPage structured data.
+- Sitemap contains 482 URLs; all sitemap URLs resolve to files in the package.
+
+IMPORTANT:
+- These are information and expression-of-interest landing pages, not live job advertisements.
+- Registration does not guarantee contracts, work, hours or income.
+- Location list reflects existing website target areas; confirm real operational coverage before publishing.
+- The package has been prepared and audited locally. It has NOT been deployed to GitHub or Cloudflare Pages.
