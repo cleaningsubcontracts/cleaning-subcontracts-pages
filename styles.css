@@ -303,3 +303,73 @@ input,select,textarea{border-color:#c9dfe2;color:#173b46}input:focus,select:focu
 .form-consent{margin-top:18px;padding:14px;border:1px solid #d8e2e4;border-radius:10px;background:#f7faf9}
 .form-consent label{display:flex;gap:10px;align-items:flex-start}
 .form-consent input{margin-top:4px;flex:0 0 auto}
+
+
+/* V18 – registration form responsive layout and consent checkbox fix */
+.register-page .split {
+  grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
+  align-items: start;
+}
+.register-page .formwrap {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  padding: clamp(18px, 2.2vw, 30px);
+}
+.register-page .formwrap,
+.register-page .formwrap * {
+  box-sizing: border-box;
+}
+.register-page .formgrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.register-page .form-consent {
+  width: 100%;
+  min-width: 0;
+}
+.register-page .form-consent label {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  align-items: start;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.register-page .form-consent input[type="checkbox"] {
+  display: block;
+  width: 18px !important;
+  min-width: 18px !important;
+  max-width: 18px !important;
+  height: 18px;
+  min-height: 18px !important;
+  margin: 3px 0 0 !important;
+  padding: 0 !important;
+  flex: none !important;
+  accent-color: #00a7a0;
+}
+.register-page .form-consent a {
+  display: inline;
+  text-decoration: underline;
+}
+.register-page .formnav {
+  align-items: center;
+  flex-wrap: wrap;
+}
+.register-page .formnav .btn {
+  min-width: 118px;
+}
+@media (max-width: 850px) {
+  .register-page .split {
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: 24px;
+  }
+}
+@media (max-width: 600px) {
+  .register-page .formwrap { padding: 18px; }
+  .register-page .formgrid { grid-template-columns: minmax(0, 1fr); }
+  .register-page .formnav { justify-content: space-between; }
+  .register-page .formnav .btn { flex: 1 1 auto; }
+}
