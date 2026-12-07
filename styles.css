@@ -697,3 +697,77 @@ a{transition:color .18s ease,background-color .18s ease,border-color .18s ease}
   .header .nav > .navlinks.open { display:flex !important; }
   .header .nav > .navlinks a { width:100% !important; justify-content:center !important; }
 }
+
+/* V20 – clean header: no secondary tagline above page content */
+.header .brand small { display:none !important; }
+
+
+/* V21 – align Register for Work directly beside the Contact tab */
+@media (min-width: 621px) {
+  .header .nav {
+    display:flex !important;
+    flex-direction:row !important;
+    flex-wrap:wrap !important;
+    align-items:center !important;
+    justify-content:center !important;
+    column-gap:8px !important;
+    row-gap:8px !important;
+    padding:12px 0 10px !important;
+  }
+  .header .nav > .brand {
+    order:0 !important;
+    flex:0 0 100% !important;
+    display:flex !important;
+    justify-content:center !important;
+    margin:0 auto !important;
+  }
+  .header .nav > .menu-toggle { display:none !important; }
+  .header .nav > .navlinks {
+    order:1 !important;
+    display:flex !important;
+    position:static !important;
+    flex:0 1 auto !important;
+    width:auto !important;
+    max-width:calc(100% - 150px) !important;
+    min-width:0 !important;
+    justify-content:center !important;
+    align-items:center !important;
+    flex-direction:row !important;
+    flex-wrap:wrap !important;
+    gap:3px !important;
+    margin:0 !important;
+    padding:0 !important;
+    border:0 !important;
+    background:transparent !important;
+    box-shadow:none !important;
+    overflow:visible !important;
+  }
+  .header .nav > .navlinks a {
+    width:auto !important;
+    white-space:nowrap !important;
+    padding:8px 9px !important;
+    font-size:12px !important;
+  }
+  .header .nav > .btn {
+    order:2 !important;
+    position:static !important;
+    display:inline-flex !important;
+    flex:0 0 auto !important;
+    align-items:center !important;
+    justify-content:center !important;
+    align-self:center !important;
+    margin:0 !important;
+    min-height:36px !important;
+    padding:8px 12px !important;
+    white-space:nowrap !important;
+    font-size:12px !important;
+  }
+}
+@media (min-width: 621px) and (max-width: 900px) {
+  .header .nav > .navlinks { max-width:100% !important; }
+  .header .nav > .navlinks a { padding:7px 6px !important; font-size:11px !important; }
+  .header .nav > .btn { margin:0 auto !important; }
+}
+@media (max-width: 620px) {
+  .header .nav { flex-direction:column !important; }
+}
