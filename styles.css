@@ -771,3 +771,27 @@ a{transition:color .18s ease,background-color .18s ease,border-color .18s ease}
 @media (max-width: 620px) {
   .header .nav { flex-direction:column !important; }
 }
+
+
+/* V22 – stronger Cleaning Subcontracts wordmark */
+.header .nav > .brand {
+  font-size:22px !important;
+  font-weight:750 !important;
+  letter-spacing:-0.35px !important;
+  line-height:1.15 !important;
+}
+.header .nav > .brand .brand-mark {
+  width:48px !important;
+  height:48px !important;
+  flex:0 0 48px !important;
+}
+@media (max-width:620px) {
+  .header .nav > .brand {
+    font-size:20px !important;
+  }
+  .header .nav > .brand .brand-mark {
+    width:44px !important;
+    height:44px !important;
+    flex-basis:44px !important;
+  }
+}
