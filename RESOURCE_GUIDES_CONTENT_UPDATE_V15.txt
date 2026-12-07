@@ -1,0 +1,33 @@
+CLEANING SUBCONTRACTS – RESOURCE GUIDES CONTENT UPDATE V15
+
+Updated five resource articles so each has genuinely distinct, practical content:
+
+1. Subcontractor Registration Checklist
+   Business details, service selection, experience, operating capacity and supporting records.
+
+2. Pricing Commercial Cleaning
+   Scope definition, labour estimates, operating costs, pricing and quote clarity.
+
+3. Quality Control for Cleaners
+   Site checklists, consistent work sequence, inspections, feedback and performance review.
+
+4. Site Induction and Safety
+   Site familiarisation, hazard identification, chemical and equipment use, emergency response and induction records.
+
+5. Insurance for Cleaning Contractors
+   Public liability, worker arrangements, other cover, policy wording and customer requirements.
+
+Also:
+- Improved the summaries on the Resources index page.
+- Updated page meta descriptions and social descriptions.
+- Kept existing page URLs and canonical URLs.
+- Synchronized any legacy nested resource copies.
+- Preserved the registration submission confirmation fix from V14.
+
+QA:
+- All five articles contain distinct content.
+- Each article has seven section headings.
+- Meta descriptions and canonical tags are present.
+- No broken internal links found in the website package.
+
+The package is prepared locally and has not been deployed to GitHub or Cloudflare Pages.
