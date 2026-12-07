@@ -1,0 +1,26 @@
+CLEANING SUBCONTRACTS – LOCATION LINK FIX V11
+
+Root cause:
+The earlier location category links used nested directory URLs such as /locations/sydney/office-cleaning-subcontract-work.html. In the GitHub upload workflow, nested folders were not being preserved consistently, so Cloudflare Pages returned 404.
+
+Fix:
+- Created 338 flat, root-level location/category pages with unique filenames.
+- Updated all 13 parent location pages to link directly to those root-level pages.
+- Updated cross-links between the category pages to use root-level URLs.
+- Added a Cloudflare Pages _redirects file with 442 permanent redirects:
+  * 104 legacy location/service URLs from earlier versions
+  * 195 nested service-category URLs
+  * 143 nested industry-category URLs
+- Updated sitemap URLs to the new root-level pages.
+- Canonical URLs and Open Graph URLs point to the root-level pages.
+
+QA:
+- 847 HTML files in the package.
+- All internal root-relative links resolve to actual files.
+- All HTML pages have title, meta description and canonical URL.
+- All 482 sitemap URLs resolve to actual files.
+- Redirects file contains 442 rules.
+
+Deployment note:
+Upload the contents of this ZIP to the root of the GitHub repository, preserving root-level filenames. Ensure the `_redirects` file is uploaded to the repository root so Cloudflare Pages applies the permanent redirects.
+The package is prepared locally and has NOT been pushed to GitHub or deployed to Cloudflare Pages.

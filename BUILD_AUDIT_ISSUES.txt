@@ -1,1 +1,0 @@
-Static checks passed: no broken local href targets, known legal placeholders, or public mailto links. Live forms, provider settings, domain/DNS, cookies/analytics and legal compliance are not verified.
