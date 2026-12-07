@@ -1,0 +1,41 @@
+CLEANING SUBCONTRACTS – WHOLE-SITE MARKETING & TRUST REVIEW V17
+
+Positioning:
+The website is aimed at cleaning businesses and independent contractors seeking commercial cleaning subcontract work. The primary conversion is an expression of interest registration, not an employee job application and not a live vacancy listing.
+
+Site-wide changes:
+- Standardised the header CTA to “Register for Work →” across the site.
+- Refreshed shared styling for cleaner typography, spacing, cards, buttons, navigation, forms and mobile layouts.
+- Improved page hero styling and consistent conversion buttons.
+- Kept the existing navigation structure and URL scheme.
+
+Homepage:
+- Reworked headline and lead message to explain the subcontractor value proposition.
+- Changed trust-bar wording to factual process-led benefits rather than implied job availability.
+- Added a three-step registration explanation.
+- Added a final registration CTA and clear expression-of-interest note.
+- Updated SEO and social metadata.
+
+Key pages:
+- Rewrote About, Services, Industries, Locations, How It Works, Requirements, FAQs and Contact page headings/lead copy to speak to subcontractor audiences.
+- Added prominent registration CTA sections to key discovery pages.
+- Improved location coverage wording so areas are described as selected service areas, not confirmed vacancies.
+- Removed an empty paragraph from About.
+- Updated page titles and meta descriptions for key pages.
+
+Trust principles:
+- No fabricated testimonials, client logos, job counts, income claims, contract guarantees or claims of existing live vacancies were added.
+- The site explains that registration is an expression of interest and does not guarantee work, contracts, hours or income.
+- The site encourages accurate capability, location and availability information.
+- No unsupported claims about fees, payment timing or vetting were introduced.
+
+QA:
+- 858 HTML files in the package.
+- All pages have titles, meta descriptions and canonical URLs.
+- All internal root-relative links resolve.
+- Key discovery pages contain a registration CTA.
+- Sitemap contains 482 URLs; all sitemap paths resolve to files.
+- Find Work page retains six sections and a clear registration journey.
+
+Deployment:
+This package is prepared locally and has not been pushed to GitHub or deployed to Cloudflare Pages.
