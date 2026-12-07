@@ -373,3 +373,52 @@ input,select,textarea{border-color:#c9dfe2;color:#173b46}input:focus,select:focu
   .register-page .formnav { justify-content: space-between; }
   .register-page .formnav .btn { flex: 1 1 auto; }
 }
+
+
+/* V19 – privacy acknowledgement: keep checkbox and full sentence on one row */
+.register-page .form-consent {
+  display: block;
+  width: 100%;
+  min-width: 0;
+}
+.register-page .form-consent label {
+  display: grid !important;
+  grid-template-columns: 18px minmax(0, 1fr) !important;
+  align-items: start;
+  justify-content: start;
+  gap: 10px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: normal;
+  word-break: normal;
+  line-height: 1.55;
+}
+.register-page .form-consent label > input[type="checkbox"] {
+  grid-column: 1;
+  grid-row: 1;
+  width: 18px !important;
+  min-width: 18px !important;
+  max-width: 18px !important;
+  height: 18px !important;
+  min-height: 18px !important;
+  margin: 2px 0 0 !important;
+  padding: 0 !important;
+}
+.register-page .form-consent label > span {
+  display: block;
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+  width: 100%;
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+.register-page .form-consent label > span a {
+  display: inline;
+  white-space: normal;
+  overflow-wrap: normal;
+  word-break: normal;
+}
