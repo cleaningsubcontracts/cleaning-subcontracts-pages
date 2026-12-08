@@ -1,0 +1,32 @@
+CLEANING SUBCONTRACTS CHATBOT — V23
+
+WHAT THIS ADDS
+- A branded floating website assistant on all 858 HTML pages.
+- A local, static knowledge database generated from the V22 website content plus a curated factual FAQ and structured service/industry/location/registration information.
+- Keyword matching and page-content retrieval. It does not call an AI model or external chatbot subscription.
+- After a visitor has interacted, it offers to submit the conversation as an enquiry.
+- The visitor must enter their name and email and actively tick the privacy/consent checkbox before submitting. The visitor can optionally provide business name, phone, ABN, capabilities, locations and availability.
+- On consented submission, Web3Forms receives the visitor's details, chat transcript, source page and consent record, using the same existing Web3Forms endpoint/key as the site's existing forms.
+- A successful submission confirmation is shown. Failed submissions can be retried.
+
+IMPORTANT DISTINCTION
+A chatbot enquiry is not the same as the full subcontractor registration. The chatbot explicitly tells the visitor that the enquiry does not complete registration or guarantee work, and links to /register.html for full registration. The website's existing three-step registration form remains unchanged.
+
+COST MODEL
+The widget, CSS and JSON database are static website files and do not require an AI API or chatbot subscription. Enquiry delivery uses the website's existing Web3Forms integration; check that provider's current plan, limits and terms independently. No third-party service can be guaranteed free forever.
+
+FILES
+- chatbot.js: widget, conversation flow, FAQ matching, consent and enquiry submission.
+- chatbot.css: responsive interface.
+- chatbot-knowledge.json: searchable knowledge base extracted from actual website pages and curated structured content.
+- All HTML pages load /chatbot.js?v=1.
+
+DATA / PRIVACY
+The chat does not store conversations in browser local storage or a chatbot vendor database. The conversation remains in the open page's memory until the page is closed or refreshed. If the visitor chooses to submit, the transcript and supplied details are sent to Web3Forms. Visitors are warned not to enter sensitive identity, health, criminal-record or financial information. The privacy consent checkbox is required. Review the Privacy Policy to ensure it expressly covers chatbot enquiries and transcript handling before publishing.
+
+QA NOTES
+- All HTML pages received the chatbot script include.
+- JavaScript syntax checked with Node.js.
+- Knowledge JSON parsed successfully: 35 page records, 15 services, 11 industries, 13 listed locations.
+- The chatbot's registration link points to the existing /register.html form.
+- This is a static, rule-based assistant, not a generative AI chatbot; answers are deliberately bounded to avoid inventing job availability, rates or guarantees.

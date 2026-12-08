@@ -1,0 +1,619 @@
+{
+  "version": "1.0",
+  "generated_from": "Cleaning Subcontracts V22 website source",
+  "core": {
+    "brand": "Cleaning Subcontracts",
+    "purpose": "Connect capable independent cleaning contractors, sole traders, established cleaning businesses, small teams and specialist providers with potential commercial cleaning subcontract opportunities.",
+    "model": "This is an expression-of-interest network, not a job board. The website does not publish individual vacancies. Registration does not guarantee work, contracts, hours or income. Profiles may be reviewed and the business may be contacted if a future customer requirement appears suitable.",
+    "audience": [
+      "Independent cleaning contractors",
+      "Sole traders",
+      "Established cleaning businesses",
+      "Small cleaning teams",
+      "Specialist cleaning service providers"
+    ],
+    "registration_fields": {
+      "required": [
+        "Contact person",
+        "Business / trading name",
+        "Email address",
+        "Phone number",
+        "ABN",
+        "Business structure",
+        "Cleaning services",
+        "Years of commercial cleaning experience",
+        "Team capacity",
+        "Equipment availability",
+        "Transport availability",
+        "State / territory",
+        "Primary suburb / postcode",
+        "Availability",
+        "Potential start date",
+        "Public liability insurance",
+        "Privacy Policy acknowledgement"
+      ],
+      "optional": [
+        "Business website or profile",
+        "Industries served",
+        "Experience and capability details",
+        "Other service locations",
+        "Workers compensation arrangements",
+        "Additional information"
+      ]
+    },
+    "services": [
+      "Commercial and office cleaning",
+      "Strata and apartment cleaning",
+      "Medical and healthcare cleaning",
+      "Retail and shopping centre cleaning",
+      "Hospitality and food venue cleaning",
+      "Industrial and warehouse cleaning",
+      "Education and childcare cleaning",
+      "Builders and post-construction cleaning",
+      "Deep and periodic cleaning",
+      "Carpet and upholstery care",
+      "Window and glass cleaning",
+      "Floor care and machine scrubbing",
+      "Pressure and exterior cleaning",
+      "Washroom hygiene and consumables",
+      "One-off, event and urgent cleaning"
+    ],
+    "industries": [
+      "Corporate offices and business parks",
+      "Strata, apartments and property management",
+      "Healthcare and allied health",
+      "Retail and shopping centres",
+      "Hospitality, cafes and accommodation",
+      "Schools, colleges and childcare",
+      "Warehousing, logistics and manufacturing",
+      "Construction and commercial property",
+      "Gyms, fitness and recreation",
+      "Community and public facilities",
+      "Events and function venues"
+    ],
+    "locations": [
+      "Sydney",
+      "Bowral",
+      "Mittagong",
+      "Moss Vale",
+      "Wollongong",
+      "Shellharbour",
+      "Campbelltown",
+      "Parramatta",
+      "Blacktown",
+      "Liverpool",
+      "Nowra",
+      "Penrith",
+      "Goulburn"
+    ],
+    "requirements": [
+      "ABN and business contact details",
+      "Relevant commercial cleaning experience",
+      "Clear description of services and service areas",
+      "Team size, equipment, transport and availability",
+      "Reliable communication and attendance",
+      "Consistent cleaning quality",
+      "Ability to follow customer site procedures",
+      "Appropriate insurance and qualifications for the work offered"
+    ],
+    "insurance": "Public liability insurance is requested in the registration form. Options are current policy, can arrange if required, or not currently held. Workers compensation arrangements are also requested where applicable. Specific requirements can vary by customer, location and service; do not promise that a particular policy or limit is sufficient.",
+    "faq": [
+      {
+        "q": "How do I register?",
+        "a": "Complete the online registration form and tell us about your business, services, experience and service areas."
+      },
+      {
+        "q": "Are there current jobs listed?",
+        "a": "No. Find Work is where cleaning businesses register their interest. The website does not publish individual vacancies."
+      },
+      {
+        "q": "What information should I provide?",
+        "a": "Business and contact details, ABN, services, experience, team capacity, equipment, service areas and availability."
+      },
+      {
+        "q": "Can an existing cleaning company register?",
+        "a": "Yes. Independent operators, established cleaning businesses and specialist service providers can register."
+      },
+      {
+        "q": "Can I choose preferred locations?",
+        "a": "Yes. Tell us the suburbs, towns or regions your business can genuinely service."
+      },
+      {
+        "q": "What happens after registration?",
+        "a": "The profile may be reviewed and you may be contacted if a future customer requirement matches your services, location and availability."
+      },
+      {
+        "q": "Is work guaranteed?",
+        "a": "No. Registration is an expression of interest only. It does not guarantee work, contracts, hours or income."
+      }
+    ],
+    "resources": [
+      {
+        "title": "Subcontractor registration checklist",
+        "purpose": "Prepare business details, service selections, experience, operating capacity and supporting records."
+      },
+      {
+        "title": "Pricing commercial cleaning",
+        "purpose": "Consider scope, labour estimates, operating costs, pricing, margin and quote clarity."
+      },
+      {
+        "title": "Quality control for cleaners",
+        "purpose": "Use site checklists, work sequences, inspections, feedback and performance reviews."
+      },
+      {
+        "title": "Site induction and safety",
+        "purpose": "Prepare for site familiarisation, hazards, chemicals, equipment, emergency response and induction records."
+      },
+      {
+        "title": "Insurance for cleaning contractors",
+        "purpose": "Understand public liability, worker arrangements, other cover, policy wording and customer requirements."
+      }
+    ],
+    "contact": "Use the Contact page for registration questions, business detail updates or general website enquiries. Do not send sensitive identity documents by ordinary email unless a secure method has been provided.",
+    "privacy": "Only ask for information needed to respond and assess potential suitability. Do not request sensitive identity, health, criminal-record or financial information in chat. Link to the website Privacy Policy before collecting personal details."
+  },
+  "pages": [
+    {
+      "url": "/",
+      "title": "Commercial Cleaning Subcontract Work | Register Your Business | Cleaning Subcontracts",
+      "headings": [
+        "Commercial cleaning work. The right subcontractor connections.",
+        "Register once. Be considered when the right work comes up.",
+        "Introduce your business",
+        "Describe your capability",
+        "Discuss a suitable match",
+        "More ways to put your skills to work.",
+        "Commercial & office cleaning",
+        "Strata & apartment cleaning",
+        "Medical & healthcare cleaning",
+        "Retail & shopping environments",
+        "Hospitality & food venues",
+        "Industrial & warehouse cleaning",
+        "Workplaces we understand.",
+        "Make it easy for the right work to find your business.",
+        "Independent operators. Growing teams. Specialist providers.",
+        "Independent contractors",
+        "Established cleaning teams",
+        "Specialist service providers"
+      ],
+      "content": "Commercial cleaning work. The right subcontractor connections. Register once. Be considered when the right work comes up. Introduce your business Describe your capability Discuss a suitable match More ways to put your skills to work. Commercial & office cleaning Strata & apartment cleaning Medical & healthcare cleaning Retail & shopping environments Hospitality & food venues Industrial & warehouse cleaning Workplaces we understand. Make it easy for the right work to find your business. Independent operators. Growing teams. Specialist providers. Independent contractors Established cleaning teams Specialist service providers Ready to register your cleaning business? Register your cleaning business to be considered for suitable commercial subcontract opportunities. Tell us your services, experience, team capacity and the locations you can reliably cover. We use your registration to understand your business and compare its capability, location and availability with future customer requirements. Provide your business details and ABN. Select services, industries, team capacity and service areas. If a requirement fits, we may contact you to discuss the scope and next steps. Register your cleaning business → From regular office and strata cleaning to floor care, glass, builders cleans and specialist projects, register the services your business is equipped to deliver. Reliable day-to-day presentation for offices, professional suites, shared workspaces and business premises. Keep shared residential spaces welcoming with consistent care of lobbies, corridors and common facilities. Support hygienic clinical environments with careful, procedure-led cleaning and site-specific requirements. Help stores and customer-facing spaces stay clean, safe and ready for trade. Cleaning support for restaurants, cafes, commercial kitchens and customer dining areas. Practical cleaning for operational facilities, storage areas and industrial workplaces. Different sites call for different experience. Let us know which industries you know, from healthcare and education to logistics, hospitality and managed properties. Your registration gives us a clearer picture of your business—not just a name on a list. Share the details that help us understand your fit for commercial sites. Your ABN, business structure and contact details Cleaning services, industries and site experience Suburbs you can service within the service area Team size, equipment, transport and availability Insurance and business details Whether you work independently or manage a small cleaning company, use your profile to explain the work you can reliably deliver. ABN-registered cleaning operators seeking suitable commercial subcontract opportunities. Small businesses with staff, supervision systems and capacity for recurring sites. Operators with the equipment, training and experience for periodic or technical cleaning tasks. Register your interest and tell us where and how you work. Share your services, experience, locations and availability for consideration against suitable future requirements. This is an expression-of-interest network, not a live vacancy board. Registration does not guarantee work, a contract, hours or income. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/about.html",
+      "title": "About Cleaning Subcontracts | Commercial Cleaning Contractor Network",
+      "headings": [
+        "A clearer way to connect cleaning businesses with commercial work",
+        "A registration network for commercial cleaning businesses",
+        "How we approach potential engagements",
+        "Expression of interest only",
+        "Put your cleaning business forward"
+      ],
+      "content": "A clearer way to connect cleaning businesses with commercial work A registration network for commercial cleaning businesses How we approach potential engagements Expression of interest only Put your cleaning business forward We invite cleaning businesses and independent contractors to register their capability for consideration when suitable commercial cleaning requirements arise. Cleaning Subcontracts is building a network of cleaning businesses and independent contractors who are interested in commercial subcontract work. Registration helps us understand each business’s services, experience, operating capacity, equipment, service areas and availability. When a customer requirement arises, we may review registered profiles and contact businesses whose capabilities and location appear suitable. We discuss the proposed scope and expectations before any engagement is considered. We consider the information supplied during registration. We may contact registrants if a client requirement appears to match their capability, location and availability. We discuss the proposed scope, timing, site expectations and commercial arrangements before any engagement. We expect relevant responsibilities, safety requirements and commercial terms to be documented before work begins. Register your business details, services, experience and availability for consideration against suitable future requirements. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/services.html",
+      "title": "Cleaning Subcontract Work by Service | Register Your Capability",
+      "headings": [
+        "Register for the cleaning services your business delivers",
+        "Explore our cleaning service categories",
+        "Commercial & office cleaning",
+        "Strata & apartment cleaning",
+        "Medical & healthcare cleaning",
+        "Retail & shopping environments",
+        "Hospitality & food venues",
+        "Industrial & warehouse cleaning",
+        "Education & childcare cleaning",
+        "Builders & post-construction cleaning",
+        "Deep & periodic cleaning",
+        "Carpet & upholstery care",
+        "Window & glass cleaning",
+        "Floor care & machine scrubbing",
+        "Pressure & exterior cleaning",
+        "Washroom hygiene & consumables",
+        "One-off, event & urgent cleans",
+        "Can your business deliver these services?"
+      ],
+      "content": "Register for the cleaning services your business delivers Explore our cleaning service categories Commercial & office cleaning Strata & apartment cleaning Medical & healthcare cleaning Retail & shopping environments Hospitality & food venues Industrial & warehouse cleaning Education & childcare cleaning Builders & post-construction cleaning Deep & periodic cleaning Carpet & upholstery care Window & glass cleaning Floor care & machine scrubbing Pressure & exterior cleaning Washroom hygiene & consumables One-off, event & urgent cleans Can your business deliver these services? Tell us which commercial cleaning services your business is experienced and equipped to provide. We may contact you when a suitable customer requirement arises. We welcome expressions of interest from experienced independent cleaners, established operators and specialist teams. Each site has its own scope, access arrangements, service frequency and site requirements. Reliable day-to-day presentation for offices, professional suites, shared workspaces and business premises. Routine desk and touchpoint cleaning, kitchens, amenities, meeting rooms, bins and agreed periodic tasks. Keep shared residential spaces welcoming with consistent care of lobbies, corridors and common facilities. Lobbies, lifts, stairwells, foyers, mail areas, bin rooms, glass and scheduled common-area presentation. Support hygienic clinical environments with careful, procedure-led cleaning and site-specific requirements. Medical centres, consulting rooms, waiting rooms, treatment areas and amenities, subject to training and site protocols. Help stores and customer-facing spaces stay clean, safe and ready for trade. Sales floors, fitting rooms, staff areas, food-court-adjacent spaces, glass and after-hours presentation. Cleaning support for restaurants, cafes, commercial kitchens and customer dining areas. Dining areas, front of house, back-of-house, floors, amenities and scheduled deep-clean tasks. Practical cleaning for operational facilities, storage areas and industrial workplaces. Warehouse floors, staff amenities, offices, loading areas and agreed industrial cleaning tasks. Help learning environments remain clean, orderly and ready for students, educators and families. Classrooms, learning spaces, staff rooms, amenities, shared areas and holiday-period cleaning. Project-based opportunities preparing new builds, renovations and refurbished spaces for handover. Builders cleans, renovation cleans, detail cleans, glass, surfaces and final presentation to an agreed scope. One-off and planned intensive cleaning for sites needing more than routine maintenance. Detailed kitchens and amenities, high-touch points, hard-to-reach areas and scheduled restorative work. Specialist carpet and soft-surface maintenance using suitable equipment and methods. Carpet extraction, spot treatment, upholstery cleaning and maintenance programmes where qualified. Create a clear, professional finish across internal and accessible external glazing. Internal glass, shopfronts, partitions, entry glazing and external work where access and safety controls allow. Maintain hard floors through planned machine cleaning, maintenance and presentation. Auto-scrubbing, floor maintenance, buffing and surface-specific care using appropriate equipment. Refresh suitable exterior hard surfaces and entry areas with controlled cleaning methods. Paths, hardstand areas, building entries, outdoor common areas and other suitable surfaces. Support clean, stocked and presentable amenities with routine checks and replenishment. Washroom cleaning, dispensers, consumables, hygiene checks and replenishment to the agreed service plan. Flexible project-based cleaning for events, seasonal needs and unexpected site requirements. Pre-event, post-event, seasonal, make-good and urgent cleaning subject to availability and scope. Tell us about your capability when you register. We can record additional skills and service offerings. Select the services you can confidently deliver and tell us about your team and equipment. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/industries.html",
+      "title": "Cleaning Subcontract Work by Industry | Register Your Experience",
+      "headings": [
+        "Show us the workplaces your team knows",
+        "Where your cleaning expertise can make a difference",
+        "Corporate offices & business parks",
+        "Strata, apartments & property managers",
+        "Healthcare & allied health",
+        "Retail, shopping centres & showrooms",
+        "Hospitality, cafes & accommodation",
+        "Schools, colleges & childcare",
+        "Warehousing, logistics & manufacturing",
+        "Construction & commercial property",
+        "Gyms, fitness & recreation",
+        "Community, civic & public facilities",
+        "Events & function venues",
+        "Show us the environments you know best.",
+        "Have experience in one of these environments?"
+      ],
+      "content": "Show us the workplaces your team knows Where your cleaning expertise can make a difference Corporate offices & business parks Strata, apartments & property managers Healthcare & allied health Retail, shopping centres & showrooms Hospitality, cafes & accommodation Schools, colleges & childcare Warehousing, logistics & manufacturing Construction & commercial property Gyms, fitness & recreation Community, civic & public facilities Events & function venues Show us the environments you know best. Have experience in one of these environments? Different sites need different experience. Register the industries and workplace environments your cleaning business can confidently service. Select the sectors that match your experience, team capacity, equipment and training. Some sites may require inductions, specialist procedures or additional compliance before work can begin. Professional workplaces, office suites, co-working spaces and multi-tenanted commercial buildings. Residential towers, apartment complexes, managed estates and shared building facilities. Medical centres, dental practices, specialist clinics and allied health premises. Retail stores, shopping precincts, showrooms and customer-facing environments. Restaurants, cafes, hotels, motels, serviced apartments and guest facilities. Schools, early learning centres, training facilities and education campuses. Distribution centres, warehouses, workshops and light industrial premises. Builders, developers, fit-out contractors and property refurbishment projects. Fitness centres, studios, sports facilities and recreation venues. Community centres, shared public facilities and selected institutional premises. Function spaces, conference venues and event facilities requiring pre- or post-event cleaning. In your registration, outline the types of premises you have serviced, the tasks you perform, the equipment you use and the size of sites your team can support. List relevant industry experience and references Describe specialist equipment and methods Identify training, inductions and business details Tell us your preferred locations and availability Tell us which industries your team understands and the sites you can reliably service. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/opportunities.html",
+      "title": "Find Cleaning Subcontract Work | Register Your Business | Cleaning Subcontracts",
+      "headings": [
+        "Find your next cleaning subcontract opportunity",
+        "More than a job listing. A way to connect your cleaning business with work.",
+        "Work that suits your business",
+        "Share your availability",
+        "Build future connections",
+        "What kind of cleaning work can you do?",
+        "Commercial & office",
+        "Strata & common areas",
+        "Retail & hospitality",
+        "Medical & healthcare",
+        "Industrial & warehouses",
+        "Specialist & periodic",
+        "How it works",
+        "Register your business",
+        "Tell us what you can do",
+        "We assess potential matches",
+        "Is this right for your cleaning business?",
+        "Have these details ready"
+      ],
+      "content": "Find your next cleaning subcontract opportunity More than a job listing. A way to connect your cleaning business with work. Work that suits your business Share your availability Build future connections What kind of cleaning work can you do? Commercial & office Strata & common areas Retail & hospitality Medical & healthcare Industrial & warehouses Specialist & periodic How it works Register your business Tell us what you can do We assess potential matches Is this right for your cleaning business? Have these details ready Ready to put your cleaning business forward? Grow your cleaning business by registering with our subcontractor network. Tell us what you do, where you work and when you’re available. When a suitable commercial cleaning requirement comes up, we can contact you to discuss it. We’re building a network of reliable cleaning subcontractors to help meet commercial customer requirements across our service areas. Whether you’re an established cleaning company, a sole trader or a small team, register your details so we can understand your business and the work you’re equipped to deliver. Tell us the services you provide, the sites you understand and the locations you can genuinely service. Let us know when you can take on work, whether that’s weekdays, evenings, nights or selected days. When a customer requirement matches your profile, we may contact you to discuss the scope and next steps. Register for the services and environments that match your team’s experience, equipment and capability. Workplaces, offices, meeting rooms, kitchens and shared areas. Apartment buildings, foyers, lifts, corridors and shared facilities. Retail premises, shopping facilities, cafes and accommodation venues. Healthcare and allied-health sites where relevant protocols can be met. Warehouses, logistics facilities and agreed industrial spaces. Builders cleans, floor care, windows, carpets and deep cleaning. Only select services your business is experienced and equipped to deliver. Each customer site has its own scope and requirements. Register once with your business details. We’ll use your profile to understand where you may fit when future customer requirements arise. Complete the online expression of interest with your business, contact and ABN details. Share your services, experience, team capacity, service locations and availability. If a suitable customer requirement arises, we may contact you to discuss the proposed work and expectations. We welcome expressions of interest from established cleaning businesses and independent contractors with an ABN who are interested in commercial subcontract work. Cleaning businesses with existing clients or teams Independent cleaning contractors and sole traders Small teams looking to take on additional sites Specialist cleaning providers with relevant capability It helps to have the following information ready before you start: Business and contact details ABN and business structure Services and relevant experience Team size and operating capacity Suburbs or regions you can service Availability and start date Register your interest today and tell us what work your business is ready to take on. Please note: This is an expression-of-interest registration, not a live job board. We do not advertise individual vacancies on this page. Registration does not guarantee work, a contract, hours or income. Any potential engagement depends on customer requirements, suitability and agreed terms. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/how-it-works.html",
+      "title": "How Cleaning Subcontractor Registration Works | Cleaning Subcontracts",
+      "headings": [
+        "A straightforward process from registration to discussion",
+        "Our registration process",
+        "Register your business",
+        "Tell us what you do",
+        "Choose your service areas",
+        "We may get in touch",
+        "Ready to introduce your cleaning business?"
+      ],
+      "content": "A straightforward process from registration to discussion Our registration process Register your business Tell us what you do Choose your service areas We may get in touch Ready to introduce your cleaning business? Introduce your cleaning business, describe what you can deliver and tell us where you can work. We may contact you if a suitable requirement arises. Share your business and contact details. Choose your cleaning services and describe your experience, team and equipment. Let us know which suburbs, towns or regions your business can service. If a customer requirement matches your profile, we may contact you to discuss the details. Complete the expression-of-interest form and share the details that help us understand your business. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/locations.html",
+      "title": "Cleaning Subcontract Work Locations in NSW | Register Your Service Area",
+      "headings": [
+        "Where can your cleaning business work?",
+        "Areas within our service area",
+        "Sydney",
+        "Parramatta",
+        "Blacktown",
+        "Penrith",
+        "Liverpool",
+        "Campbelltown",
+        "Wollongong",
+        "Shellharbour",
+        "Nowra",
+        "Bowral",
+        "Mittagong",
+        "Moss Vale",
+        "Goulburn",
+        "Can your business service one of these areas?"
+      ],
+      "content": "Where can your cleaning business work? Areas within our service area Sydney Parramatta Blacktown Penrith Liverpool Campbelltown Wollongong Shellharbour Nowra Bowral Mittagong Moss Vale Goulburn Can your business service one of these areas? Tell us the suburbs, towns and regions your business can reliably service. We consider location and travel suitability when reviewing future customer requirements. Coverage is assessed by location and site requirements. Register your business for consideration for potential commercial cleaning requirements in this area. Availability and coverage are confirmed individually. Tell us your preferred suburbs, towns and travel area. We will consider location when reviewing potential matches. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/requirements.html",
+      "title": "Cleaning Subcontractor Requirements | Business Readiness",
+      "headings": [
+        "What helps your cleaning business stand out",
+        "Business details",
+        "Service standards",
+        "Ready to register your capability?"
+      ],
+      "content": "What helps your cleaning business stand out Business details Service standards Ready to register your capability? We want to understand what your business can reliably deliver. Use this guide to prepare your business details, experience, equipment and service availability. ABN and business contact details Relevant commercial cleaning experience Services offered and locations covered Team size, equipment and availability Reliable communication and attendance Consistent cleaning quality Ability to follow customer site procedures Appropriate insurance and qualifications for the work offered Requirements can vary depending on the customer, location and type of cleaning service. We will discuss any specific requirements if a suitable opportunity arises. Complete the registration form with accurate details about your business and operating capability. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/faqs.html",
+      "title": "Cleaning Subcontractor Registration FAQs | Cleaning Subcontracts",
+      "headings": [
+        "Questions about registering for cleaning subcontract work",
+        "How do I register?",
+        "Are there current jobs listed on this website?",
+        "What information should I provide?",
+        "Can an existing cleaning company register?",
+        "Can I choose my preferred locations?",
+        "What happens after I register?",
+        "How can I contact you?",
+        "Ready to register your cleaning business?"
+      ],
+      "content": "Questions about registering for cleaning subcontract work How do I register? Are there current jobs listed on this website? What information should I provide? Can an existing cleaning company register? Can I choose my preferred locations? What happens after I register? How can I contact you? Ready to register your cleaning business? Understand how registration works, what information to provide and what happens if a suitable customer requirement arises. Complete the online registration form and tell us about your business, services, experience and service areas. No. Find Work is where cleaning businesses register their interest. We do not publish individual vacancies. Provide your business and contact details, ABN where applicable, cleaning services, experience, team capacity, equipment, service areas and availability. Yes. We welcome independent operators, established cleaning businesses and specialist service providers. Yes. Tell us the suburbs, towns or regions your business can service. We review your profile and may contact you if a future customer requirement matches your services, location and availability. Use our Contact form for general questions or registration enquiries. It takes a few steps to tell us about your business, services, service areas and availability. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/contact.html",
+      "title": "Contact Cleaning Subcontracts | Registration & Contractor Enquiries",
+      "headings": [
+        "Need help with your registration?",
+        "Subcontractor enquiries"
+      ],
+      "content": "Need help with your registration? Subcontractor enquiries Contact us about your subcontractor registration, updating your business details or general website enquiries. For registration questions, document updates or general enquiries, use the form. Please do not send sensitive identity documents by ordinary email unless a secure method has been provided. Registration: Register as a subcontractor Website: Cleaning Subcontracts We use the details you provide to respond to your enquiry and manage related communications. Please do not include sensitive identity or financial information. Read our Privacy Policy . If the form does not work, please try again later or use the Contact page. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/resources.html",
+      "title": "Cleaning Contractor Resources, Guides &amp; Checklists | Cleaning Subcontracts",
+      "headings": [
+        "Resources for Cleaning Businesses",
+        "Useful guides",
+        "Subcontractor registration checklist",
+        "Pricing commercial cleaning",
+        "Quality control for cleaning businesses",
+        "Site induction and safety",
+        "Insurance considerations"
+      ],
+      "content": "Resources for Cleaning Businesses Useful guides Subcontractor registration checklist Pricing commercial cleaning Quality control for cleaning businesses Site induction and safety Insurance considerations Practical information to help cleaning businesses prepare for commercial work. Explore straightforward guides covering registration, pricing, service quality and preparing for a new site. A step-by-step preparation list for business details, service capability, experience, team capacity and service areas. Work through site scope, labour estimates, travel, supplies, overheads, margin and quote assumptions. Build site checklists, carry out inspections, record issues and improve cleaning consistency. Prepare teams for site access, hazards, chemical use, equipment, emergencies and incident reporting. Review common policy types, exclusions, certificates of currency and customer insurance requirements. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/register.html",
+      "title": "Register as a Commercial Cleaning Subcontractor | Cleaning Subcontracts",
+      "headings": [
+        "Register Your Cleaning Business as a Subcontractor",
+        "Register your interest",
+        "1. Your business details",
+        "2. Cleaning capability",
+        "3. Locations and availability"
+      ],
+      "content": "Register Your Cleaning Business as a Subcontractor Register your interest 1. Your business details 2. Cleaning capability 3. Locations and availability Submit an expression of interest and tell us about your business, cleaning capability, service areas and availability. We may contact you if a suitable commercial cleaning requirement arises. Complete the steps as accurately as possible. We retain your expression of interest for consideration against suitable future requirements and may contact you for clarification or supporting information. Business and contact details Services, experience and capacity Locations and availability We use the details you provide to assess your business for potential future commercial cleaning requirements and contact you if a suitable match arises. Your information is handled under our Privacy Policy . Do not submit sensitive identity, health, criminal-record or financial information through this form. Tell us the NSW suburbs or towns your business can genuinely service. We may consider this information when assessing suitability for a future requirement. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/privacy.html",
+      "title": "Privacy Policy | Cleaning Subcontracts",
+      "headings": [
+        "Privacy Policy",
+        "Information we collect",
+        "How we use information",
+        "When information may be shared",
+        "Website and third-party services",
+        "Security and retention",
+        "Your choices and privacy requests",
+        "Changes to this policy"
+      ],
+      "content": "Privacy Policy Information we collect How we use information When information may be shared Website and third-party services Security and retention Your choices and privacy requests Changes to this policy How we handle information you provide through this website. Effective date: 7 December 2026 Cleaning Subcontracts (ABN 35 470 276 381) respects your privacy. This policy explains how we collect, use and protect information submitted through our website. We may collect your name, business name, contact details, ABN, services, experience, service areas, availability and the information you include in an enquiry or registration. We may also collect basic technical information when you visit the website, such as browser and device information. We use information to respond to enquiries, review subcontractor registrations, assess suitability for potential cleaning requirements, communicate with you, improve our website and meet legal obligations. We may share relevant information with service providers who help operate our website, forms and communications, with professional advisers, or with a customer where reasonably necessary to consider a potential cleaning engagement. We do not sell your personal information. We may also disclose information where required or authorised by law. Our website may use hosting, form-processing and other technology providers. These providers may process information in Australia or overseas, in accordance with their services and terms. The website may use essential cookies or similar technologies for functionality and security. You can manage cookies through your browser settings. We take reasonable steps to protect information from misuse, loss and unauthorised access. We keep information only for as long as reasonably necessary for the purpose it was collected, or as required by law, and then securely delete or de-identify it where appropriate. You can ask to access or correct information you have provided, withdraw a registration or raise a privacy concern by using our Contact form . We may need to verify your identity before responding. We will handle privacy complaints in accordance with applicable privacy laws. We may update this policy from time to time. The current version will appear on this page. For privacy enquiries, please use the Contact form . Register your cleaning business for consideration when suitable commercial cleaning requirements arise."
+    },
+    {
+      "url": "/terms.html",
+      "title": "Website Terms and Conditions | Cleaning Subcontracts",
+      "headings": [
+        "Website Terms and Conditions",
+        "Using this website",
+        "Subcontractor registrations",
+        "Separate agreements",
+        "Website content and intellectual property",
+        "Third-party services and links",
+        "Liability",
+        "Privacy",
+        "Governing law and contact"
+      ],
+      "content": "Website Terms and Conditions Using this website Subcontractor registrations Separate agreements Website content and intellectual property Third-party services and links Liability Privacy Governing law and contact Simple terms for using the Cleaning Subcontracts website. Effective date: 7 December 2026 These terms apply when you access or use the Cleaning Subcontracts website (ABN 35 470 276 381). By using the website, you agree to these terms. The website provides information about commercial cleaning services and allows customers to make enquiries and cleaning businesses to register their interest in potential subcontracting opportunities. Website content is general information and may be updated without notice. The Find Work and Register pages collect expressions of interest. They are not job advertisements or a guarantee of available work. Registering does not guarantee acceptance, selection, work, income, hours or an ongoing arrangement. We may contact you if your business appears suitable for a future customer requirement. When submitting information, you must ensure it is accurate and that you are authorised to provide it. Please do not submit sensitive identity, financial, health or other confidential information through general website forms. A website enquiry or registration does not create a contract, subcontractor engagement, employment relationship, agency or partnership. Any cleaning work must be separately discussed and agreed in writing by the relevant parties. Website text, branding, images and design are owned by or licensed to Cleaning Subcontracts or their respective owners. You may use the website for personal or business information purposes but must not copy or commercially reproduce its content without permission, except where permitted by law. The website may link to or use third-party services. Those services are operated independently and may be subject to their own terms and privacy policies. We take reasonable care with website information but do not guarantee that all content is complete, current or uninterrupted. Nothing in these terms excludes, restricts or modifies any right or remedy that cannot lawfully be excluded under the Australian Consumer Law or other applicable law. Information submitted through this website is handled in accordance with our Privacy Policy . These terms are governed by the laws of New South Wales and applicable Commonwealth laws. For questions about the website or these terms, please use our Contact form . Register your cleaning business for consideration when suitable commercial cleaning requirements arise."
+    },
+    {
+      "url": "/locations/sydney.html",
+      "title": "Cleaning Subcontractor Work in Sydney | Cleaning Subcontracts",
+      "headings": [
+        "Cleaning Subcontractor Work in Sydney",
+        "Register your cleaning business in Sydney",
+        "Types of work you may be suited to",
+        "Who can register?"
+      ],
+      "content": "Cleaning Subcontractor Work in Sydney Register your cleaning business in Sydney Types of work you may be suited to Who can register? Register your cleaning business to express interest in potential commercial cleaning subcontract opportunities in Sydney. Share your ABN, services, availability and operating locations with Cleaning Subcontracts. Coverage and suitable opportunities are confirmed individually. Cleaning Subcontracts invites independent cleaning contractors and cleaning businesses operating in Sydney to register their interest in potential commercial cleaning requirements. Provide your operating area, travel radius, service capability and availability. Office and workplace cleaning Strata and common-area cleaning Retail and commercial cleaning Industrial and warehouse cleaning Periodic and specialist cleaning Cleaning businesses and independent operators with relevant experience, appropriate business arrangements and the capability to meet the scope and site requirements of a particular assignment. Availability depends on future customer requirements in the area. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/locations/bowral.html",
+      "title": "Cleaning Subcontractor Work in Bowral | Cleaning Subcontracts",
+      "headings": [
+        "Cleaning Subcontractor Work in Bowral",
+        "Register your cleaning business in Bowral",
+        "Types of work you may be suited to",
+        "Who can register?"
+      ],
+      "content": "Cleaning Subcontractor Work in Bowral Register your cleaning business in Bowral Types of work you may be suited to Who can register? Register your cleaning business to express interest in potential commercial cleaning subcontract opportunities in Bowral. Share your ABN, services, availability and operating locations with Cleaning Subcontracts. Coverage and suitable opportunities are confirmed individually. Cleaning Subcontracts invites independent cleaning contractors and cleaning businesses operating in Bowral to register their interest in potential commercial cleaning requirements. Provide your operating area, travel radius, service capability and availability. Office and workplace cleaning Strata and common-area cleaning Retail and commercial cleaning Industrial and warehouse cleaning Periodic and specialist cleaning Cleaning businesses and independent operators with relevant experience, appropriate business arrangements and the capability to meet the scope and site requirements of a particular assignment. Availability depends on future customer requirements in the area. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/locations/mittagong.html",
+      "title": "Cleaning Subcontractor Work in Mittagong | Cleaning Subcontracts",
+      "headings": [
+        "Cleaning Subcontractor Work in Mittagong",
+        "Register your cleaning business in Mittagong",
+        "Types of work you may be suited to",
+        "Who can register?"
+      ],
+      "content": "Cleaning Subcontractor Work in Mittagong Register your cleaning business in Mittagong Types of work you may be suited to Who can register? Register your cleaning business to express interest in potential commercial cleaning subcontract opportunities in Mittagong. Share your ABN, services, availability and operating locations with Cleaning Subcontracts. Coverage and suitable opportunities are confirmed individually. Cleaning Subcontracts invites independent cleaning contractors and cleaning businesses operating in Mittagong to register their interest in potential commercial cleaning requirements. Provide your operating area, travel radius, service capability and availability. Office and workplace cleaning Strata and common-area cleaning Retail and commercial cleaning Industrial and warehouse cleaning Periodic and specialist cleaning Cleaning businesses and independent operators with relevant experience, appropriate business arrangements and the capability to meet the scope and site requirements of a particular assignment. Availability depends on future customer requirements in the area. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/locations/moss-vale.html",
+      "title": "Cleaning Subcontractor Work in Moss Vale | Cleaning Subcontracts",
+      "headings": [
+        "Cleaning Subcontractor Work in Moss Vale",
+        "Register your cleaning business in Moss Vale",
+        "Types of work you may be suited to",
+        "Who can register?"
+      ],
+      "content": "Cleaning Subcontractor Work in Moss Vale Register your cleaning business in Moss Vale Types of work you may be suited to Who can register? Register your cleaning business to express interest in potential commercial cleaning subcontract opportunities in Moss Vale. Share your ABN, services, availability and operating locations with Cleaning Subcontracts. Coverage and suitable opportunities are confirmed individually. Cleaning Subcontracts invites independent cleaning contractors and cleaning businesses operating in Moss Vale to register their interest in potential commercial cleaning requirements. Provide your operating area, travel radius, service capability and availability. Office and workplace cleaning Strata and common-area cleaning Retail and commercial cleaning Industrial and warehouse cleaning Periodic and specialist cleaning Cleaning businesses and independent operators with relevant experience, appropriate business arrangements and the capability to meet the scope and site requirements of a particular assignment. Availability depends on future customer requirements in the area. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/locations/wollongong.html",
+      "title": "Cleaning Subcontractor Work in Wollongong | Cleaning Subcontracts",
+      "headings": [
+        "Cleaning Subcontractor Work in Wollongong",
+        "Register your cleaning business in Wollongong",
+        "Types of work you may be suited to",
+        "Who can register?"
+      ],
+      "content": "Cleaning Subcontractor Work in Wollongong Register your cleaning business in Wollongong Types of work you may be suited to Who can register? Register your cleaning business to express interest in potential commercial cleaning subcontract opportunities in Wollongong. Share your ABN, services, availability and operating locations with Cleaning Subcontracts. Coverage and suitable opportunities are confirmed individually. Cleaning Subcontracts invites independent cleaning contractors and cleaning businesses operating in Wollongong to register their interest in potential commercial cleaning requirements. Provide your operating area, travel radius, service capability and availability. Office and workplace cleaning Strata and common-area cleaning Retail and commercial cleaning Industrial and warehouse cleaning Periodic and specialist cleaning Cleaning businesses and independent operators with relevant experience, appropriate business arrangements and the capability to meet the scope and site requirements of a particular assignment. Availability depends on future customer requirements in the area. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/locations/shellharbour.html",
+      "title": "Cleaning Subcontractor Work in Shellharbour | Cleaning Subcontracts",
+      "headings": [
+        "Cleaning Subcontractor Work in Shellharbour",
+        "Register your cleaning business in Shellharbour",
+        "Types of work you may be suited to",
+        "Who can register?"
+      ],
+      "content": "Cleaning Subcontractor Work in Shellharbour Register your cleaning business in Shellharbour Types of work you may be suited to Who can register? Register your cleaning business to express interest in potential commercial cleaning subcontract opportunities in Shellharbour. Share your ABN, services, availability and operating locations with Cleaning Subcontracts. Coverage and suitable opportunities are confirmed individually. Cleaning Subcontracts invites independent cleaning contractors and cleaning businesses operating in Shellharbour to register their interest in potential commercial cleaning requirements. Provide your operating area, travel radius, service capability and availability. Office and workplace cleaning Strata and common-area cleaning Retail and commercial cleaning Industrial and warehouse cleaning Periodic and specialist cleaning Cleaning businesses and independent operators with relevant experience, appropriate business arrangements and the capability to meet the scope and site requirements of a particular assignment. Availability depends on future customer requirements in the area. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/locations/campbelltown.html",
+      "title": "Cleaning Subcontractor Work in Campbelltown | Cleaning Subcontracts",
+      "headings": [
+        "Cleaning Subcontractor Work in Campbelltown",
+        "Register your cleaning business in Campbelltown",
+        "Types of work you may be suited to",
+        "Who can register?"
+      ],
+      "content": "Cleaning Subcontractor Work in Campbelltown Register your cleaning business in Campbelltown Types of work you may be suited to Who can register? Register your cleaning business to express interest in potential commercial cleaning subcontract opportunities in Campbelltown. Share your ABN, services, availability and operating locations with Cleaning Subcontracts. Coverage and suitable opportunities are confirmed individually. Cleaning Subcontracts invites independent cleaning contractors and cleaning businesses operating in Campbelltown to register their interest in potential commercial cleaning requirements. Provide your operating area, travel radius, service capability and availability. Office and workplace cleaning Strata and common-area cleaning Retail and commercial cleaning Industrial and warehouse cleaning Periodic and specialist cleaning Cleaning businesses and independent operators with relevant experience, appropriate business arrangements and the capability to meet the scope and site requirements of a particular assignment. Availability depends on future customer requirements in the area. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/locations/parramatta.html",
+      "title": "Cleaning Subcontractor Work in Parramatta | Cleaning Subcontracts",
+      "headings": [
+        "Cleaning Subcontractor Work in Parramatta",
+        "Register your cleaning business in Parramatta",
+        "Types of work you may be suited to",
+        "Who can register?"
+      ],
+      "content": "Cleaning Subcontractor Work in Parramatta Register your cleaning business in Parramatta Types of work you may be suited to Who can register? Register your cleaning business to express interest in potential commercial cleaning subcontract opportunities in Parramatta. Share your ABN, services, availability and operating locations with Cleaning Subcontracts. Coverage and suitable opportunities are confirmed individually. Cleaning Subcontracts invites independent cleaning contractors and cleaning businesses operating in Parramatta to register their interest in potential commercial cleaning requirements. Provide your operating area, travel radius, service capability and availability. Office and workplace cleaning Strata and common-area cleaning Retail and commercial cleaning Industrial and warehouse cleaning Periodic and specialist cleaning Cleaning businesses and independent operators with relevant experience, appropriate business arrangements and the capability to meet the scope and site requirements of a particular assignment. Availability depends on future customer requirements in the area. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/locations/blacktown.html",
+      "title": "Cleaning Subcontractor Work in Blacktown | Cleaning Subcontracts",
+      "headings": [
+        "Cleaning Subcontractor Work in Blacktown",
+        "Register your cleaning business in Blacktown",
+        "Types of work you may be suited to",
+        "Who can register?"
+      ],
+      "content": "Cleaning Subcontractor Work in Blacktown Register your cleaning business in Blacktown Types of work you may be suited to Who can register? Register your cleaning business to express interest in potential commercial cleaning subcontract opportunities in Blacktown. Share your ABN, services, availability and operating locations with Cleaning Subcontracts. Coverage and suitable opportunities are confirmed individually. Cleaning Subcontracts invites independent cleaning contractors and cleaning businesses operating in Blacktown to register their interest in potential commercial cleaning requirements. Provide your operating area, travel radius, service capability and availability. Office and workplace cleaning Strata and common-area cleaning Retail and commercial cleaning Industrial and warehouse cleaning Periodic and specialist cleaning Cleaning businesses and independent operators with relevant experience, appropriate business arrangements and the capability to meet the scope and site requirements of a particular assignment. Availability depends on future customer requirements in the area. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/locations/liverpool.html",
+      "title": "Cleaning Subcontractor Work in Liverpool | Cleaning Subcontracts",
+      "headings": [
+        "Cleaning Subcontractor Work in Liverpool",
+        "Register your cleaning business in Liverpool",
+        "Types of work you may be suited to",
+        "Who can register?"
+      ],
+      "content": "Cleaning Subcontractor Work in Liverpool Register your cleaning business in Liverpool Types of work you may be suited to Who can register? Register your cleaning business to express interest in potential commercial cleaning subcontract opportunities in Liverpool. Share your ABN, services, availability and operating locations with Cleaning Subcontracts. Coverage and suitable opportunities are confirmed individually. Cleaning Subcontracts invites independent cleaning contractors and cleaning businesses operating in Liverpool to register their interest in potential commercial cleaning requirements. Provide your operating area, travel radius, service capability and availability. Office and workplace cleaning Strata and common-area cleaning Retail and commercial cleaning Industrial and warehouse cleaning Periodic and specialist cleaning Cleaning businesses and independent operators with relevant experience, appropriate business arrangements and the capability to meet the scope and site requirements of a particular assignment. Availability depends on future customer requirements in the area. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/locations/nowra.html",
+      "title": "Cleaning Subcontractor Work in Nowra | Cleaning Subcontracts",
+      "headings": [
+        "Cleaning Subcontractor Work in Nowra",
+        "Register your cleaning business in Nowra",
+        "Types of work you may be suited to",
+        "Who can register?"
+      ],
+      "content": "Cleaning Subcontractor Work in Nowra Register your cleaning business in Nowra Types of work you may be suited to Who can register? Register your cleaning business to express interest in potential commercial cleaning subcontract opportunities in Nowra. Share your ABN, services, availability and operating locations with Cleaning Subcontracts. Coverage and suitable opportunities are confirmed individually. Cleaning Subcontracts invites independent cleaning contractors and cleaning businesses operating in Nowra to register their interest in potential commercial cleaning requirements. Provide your operating area, travel radius, service capability and availability. Office and workplace cleaning Strata and common-area cleaning Retail and commercial cleaning Industrial and warehouse cleaning Periodic and specialist cleaning Cleaning businesses and independent operators with relevant experience, appropriate business arrangements and the capability to meet the scope and site requirements of a particular assignment. Availability depends on future customer requirements in the area. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/locations/penrith.html",
+      "title": "Cleaning Subcontractor Work in Penrith | Cleaning Subcontracts",
+      "headings": [
+        "Cleaning Subcontractor Work in Penrith",
+        "Register your cleaning business in Penrith",
+        "Types of work you may be suited to",
+        "Who can register?"
+      ],
+      "content": "Cleaning Subcontractor Work in Penrith Register your cleaning business in Penrith Types of work you may be suited to Who can register? Register your cleaning business to express interest in potential commercial cleaning subcontract opportunities in Penrith. Share your ABN, services, availability and operating locations with Cleaning Subcontracts. Coverage and suitable opportunities are confirmed individually. Cleaning Subcontracts invites independent cleaning contractors and cleaning businesses operating in Penrith to register their interest in potential commercial cleaning requirements. Provide your operating area, travel radius, service capability and availability. Office and workplace cleaning Strata and common-area cleaning Retail and commercial cleaning Industrial and warehouse cleaning Periodic and specialist cleaning Cleaning businesses and independent operators with relevant experience, appropriate business arrangements and the capability to meet the scope and site requirements of a particular assignment. Availability depends on future customer requirements in the area. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/locations/goulburn.html",
+      "title": "Cleaning Subcontractor Work in Goulburn | Cleaning Subcontracts",
+      "headings": [
+        "Cleaning Subcontractor Work in Goulburn",
+        "Register your cleaning business in Goulburn",
+        "Types of work you may be suited to",
+        "Who can register?"
+      ],
+      "content": "Cleaning Subcontractor Work in Goulburn Register your cleaning business in Goulburn Types of work you may be suited to Who can register? Register your cleaning business to express interest in potential commercial cleaning subcontract opportunities in Goulburn. Share your ABN, services, availability and operating locations with Cleaning Subcontracts. Coverage and suitable opportunities are confirmed individually. Cleaning Subcontracts invites independent cleaning contractors and cleaning businesses operating in Goulburn to register their interest in potential commercial cleaning requirements. Provide your operating area, travel radius, service capability and availability. Office and workplace cleaning Strata and common-area cleaning Retail and commercial cleaning Industrial and warehouse cleaning Periodic and specialist cleaning Cleaning businesses and independent operators with relevant experience, appropriate business arrangements and the capability to meet the scope and site requirements of a particular assignment. Availability depends on future customer requirements in the area. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/services/builders-cleaning-subcontracting.html",
+      "title": "Builders Cleaning Subcontractor Jobs &amp; Contracts | Cleaning Subcontracts",
+      "headings": [
+        "Builders Cleaning Subcontractor Work",
+        "What this work may involve",
+        "What to include in your profile"
+      ],
+      "content": "Builders Cleaning Subcontractor Work What this work may involve What to include in your profile Builders cleaning may include rough cleans, detail cleans, window and frame cleaning, fixtures, floors and handover presentation. Scope, site access and construction safety controls should be agreed before work begins. Relevant site and service experience Equipment and products available to your business Team size and supervision arrangements Locations and times you can service Training, insurance relevant to the work Only indicate capability for tasks your business can safely and competently deliver. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/services/education-facility-cleaning-subcontracting.html",
+      "title": "Education Facility Cleaning Subcontractor Jobs &amp; Contracts | Cleaning Subcontracts",
+      "headings": [
+        "Education Facility Cleaning Subcontractor Work",
+        "What this work may involve",
+        "What to include in your profile"
+      ],
+      "content": "Education Facility Cleaning Subcontractor Work What this work may involve What to include in your profile Education cleaning can include classrooms, shared spaces, amenities, staff areas and periodic detail work. Child-safe requirements, access arrangements and school-specific procedures may apply. Relevant site and service experience Equipment and products available to your business Team size and supervision arrangements Locations and times you can service Training, insurance relevant to the work Only indicate capability for tasks your business can safely and competently deliver. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/services/medical-cleaning-subcontracting.html",
+      "title": "Medical Cleaning Subcontractor Jobs &amp; Contracts | Cleaning Subcontracts",
+      "headings": [
+        "Medical Cleaning Subcontractor Work",
+        "What this work may involve",
+        "What to include in your profile"
+      ],
+      "content": "Medical Cleaning Subcontractor Work What this work may involve What to include in your profile Healthcare cleaning requires attention to site protocols, infection prevention procedures, approved products and any training or competency requirements specified for the facility. Only register for work your business is qualified and equipped to undertake. Relevant site and service experience Equipment and products available to your business Team size and supervision arrangements Locations and times you can service Training, insurance relevant to the work Only indicate capability for tasks your business can safely and competently deliver. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/services/office-cleaning-subcontracting.html",
+      "title": "Office Cleaning Subcontractor Jobs &amp; Contracts | Cleaning Subcontracts",
+      "headings": [
+        "Office Cleaning Subcontractor Work",
+        "What this work may involve",
+        "What to include in your profile"
+      ],
+      "content": "Office Cleaning Subcontractor Work What this work may involve What to include in your profile Commercial office cleaning opportunities can include scheduled cleaning of workstations, meeting rooms, kitchens, amenities and shared spaces. Contractors should be familiar with agreed cleaning specifications, secure access and after-hours protocols. Relevant site and service experience Equipment and products available to your business Team size and supervision arrangements Locations and times you can service Training, insurance relevant to the work Only indicate capability for tasks your business can safely and competently deliver. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/services/retail-cleaning-subcontracting.html",
+      "title": "Retail Cleaning Subcontractor Jobs &amp; Contracts | Cleaning Subcontracts",
+      "headings": [
+        "Retail Cleaning Subcontractor Work",
+        "What this work may involve",
+        "What to include in your profile"
+      ],
+      "content": "Retail Cleaning Subcontractor Work What this work may involve What to include in your profile Retail and commercial cleaning may include shop floors, customer areas, amenities, staff rooms, glass and periodic detail cleaning. Trading hours and customer safety requirements can influence the scope. Relevant site and service experience Equipment and products available to your business Team size and supervision arrangements Locations and times you can service Training, insurance relevant to the work Only indicate capability for tasks your business can safely and competently deliver. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/services/specialist-cleaning-subcontracting.html",
+      "title": "Specialist Cleaning Subcontractor Jobs &amp; Contracts | Cleaning Subcontracts",
+      "headings": [
+        "Specialist Cleaning Subcontractor Work",
+        "What this work may involve",
+        "What to include in your profile"
+      ],
+      "content": "Specialist Cleaning Subcontractor Work What this work may involve What to include in your profile Specialist assignments may include deep cleaning, floor scrubbing, carpet care, window cleaning and periodic projects. Contractors should identify the equipment, training and experience relevant to each task. Relevant site and service experience Equipment and products available to your business Team size and supervision arrangements Locations and times you can service Training, insurance relevant to the work Only indicate capability for tasks your business can safely and competently deliver. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/services/strata-cleaning-subcontracting.html",
+      "title": "Strata Cleaning Subcontractor Jobs &amp; Contracts | Cleaning Subcontracts",
+      "headings": [
+        "Strata Cleaning Subcontractor Work",
+        "What this work may involve",
+        "What to include in your profile"
+      ],
+      "content": "Strata Cleaning Subcontractor Work What this work may involve What to include in your profile Strata cleaning may involve apartment common areas, foyers, lifts, stairwells, corridors, bin rooms and shared amenities. Reliable scheduling, presentation standards and communication with site contacts are important. Relevant site and service experience Equipment and products available to your business Team size and supervision arrangements Locations and times you can service Training, insurance relevant to the work Only indicate capability for tasks your business can safely and competently deliver. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    },
+    {
+      "url": "/services/warehouse-cleaning-subcontracting.html",
+      "title": "Warehouse Cleaning Subcontractor Jobs &amp; Contracts | Cleaning Subcontracts",
+      "headings": [
+        "Warehouse Cleaning Subcontractor Work",
+        "What this work may involve",
+        "What to include in your profile"
+      ],
+      "content": "Warehouse Cleaning Subcontractor Work What this work may involve What to include in your profile Industrial and warehouse sites may require machine cleaning, dust control, amenities cleaning, floor maintenance and strict safety coordination. Site inductions and task-specific risk controls may apply. Relevant site and service experience Equipment and products available to your business Team size and supervision arrangements Locations and times you can service Training, insurance relevant to the work Only indicate capability for tasks your business can safely and competently deliver. Connecting capable independent cleaning contractors with potential commercial cleaning opportunities. Register your interest and tell us where and how you work."
+    }
+  ]
+}
